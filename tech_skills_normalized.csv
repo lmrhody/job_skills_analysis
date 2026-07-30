@@ -1,0 +1,529 @@
+dimension,group,slide,technology_raw,rank,skill_canonical
+role,"Archives, Preservation & Special Collections",21,MS Access/Office/Excel,1,Microsoft Access
+role,"Archives, Preservation & Special Collections",21,MS Access/Office/Excel,1,Microsoft Office
+role,"Archives, Preservation & Special Collections",21,MS Access/Office/Excel,1,Microsoft Excel
+role,"Archives, Preservation & Special Collections",21,ArchivesSpace,2,ArchivesSpace
+role,"Archives, Preservation & Special Collections",21,DACS,3,DACS
+role,"Archives, Preservation & Special Collections",21,EAD,4,EAD
+role,"Archives, Preservation & Special Collections",21,MARC,5,MARC
+role,"Archives, Preservation & Special Collections",21,Dublin Core,6,Dublin Core
+role,"Archives, Preservation & Special Collections",21,Alma/Ex Libris/Primo,7,Alma/ExLibris/Primo
+role,"Archives, Preservation & Special Collections",21,CONTENTdm,8,CONTENTdm
+role,"Archives, Preservation & Special Collections",21,RDA,9,RDA
+role,"Archives, Preservation & Special Collections",21,Preservica,10,Preservica
+role,"Archives, Preservation & Special Collections",21,HTML,11,HTML
+role,"Archives, Preservation & Special Collections",21,LCSH,12,LCSH
+role,"Archives, Preservation & Special Collections",21,XML,13,XML
+role,"Archives, Preservation & Special Collections",21,Adobe Creative Cloud,14,Adobe Creative Cloud
+role,"Archives, Preservation & Special Collections",21,Digital Commons,15,Digital Commons
+role,"Archives, Preservation & Special Collections",21,Islandora,16,Islandora
+role,"Archives, Preservation & Special Collections",21,Python/R,17,Python
+role,"Archives, Preservation & Special Collections",21,Python/R,17,R
+role,"Archives, Preservation & Special Collections",21,Omeka,18,Omeka
+role,"Archives, Preservation & Special Collections",21,Google Workspace,19,Google Workspace
+role,"Archives, Preservation & Special Collections",21,DSpace,20,DSpace
+role,"Archives, Preservation & Special Collections",21,Zoom,21,Zoom
+role,"Archives, Preservation & Special Collections",21,AACR2,22,AACR2
+role,"Archives, Preservation & Special Collections",21,Archivematica,23,Archivematica
+role,"Archives, Preservation & Special Collections",21,LibGuides,24,LibGuides
+role,"Archives, Preservation & Special Collections",21,LCC,25,LCC
+role,"Archives, Preservation & Special Collections",21,FOLIO,26,FOLIO
+role,"Archives, Preservation & Special Collections",21,SharePoint,27,Microsoft SharePoint
+role,"Archives, Preservation & Special Collections",21,Microsoft Power BI,28,Microsoft Power BI
+role,"Archives, Preservation & Special Collections",21,OAI-PMH,29,OAI-PMH
+role,Cataloging & Metadata,22,MS Access/Office/Excel,1,Microsoft Excel
+role,Cataloging & Metadata,22,MS Access/Office/Excel,1,Microsoft Access
+role,Cataloging & Metadata,22,MS Access/Office/Excel,1,Microsoft Office
+role,Cataloging & Metadata,22,MARC,2,MARC
+role,Cataloging & Metadata,22,RDA,3,RDA
+role,Cataloging & Metadata,22,LCSH,4,LCSH
+role,Cataloging & Metadata,22,Alma/Ex Libris/Primo,5,Alma/ExLibris/Primo
+role,Cataloging & Metadata,22,LCC,6,LCC
+role,Cataloging & Metadata,22,AACR2,7,AACR2
+role,Cataloging & Metadata,22,Dublin Core,8,Dublin Core
+role,Cataloging & Metadata,22,Python/R,9,R
+role,Cataloging & Metadata,22,Python/R,9,Python
+role,Cataloging & Metadata,22,ArchivesSpace,10,ArchivesSpace
+role,Cataloging & Metadata,22,EAD,11,EAD
+role,Cataloging & Metadata,22,HTML/CSS,12,CSS
+role,Cataloging & Metadata,22,HTML/CSS,12,HTML
+role,Cataloging & Metadata,22,DACS,13,DACS
+role,Cataloging & Metadata,22,Sierra,14,Sierra
+role,Cataloging & Metadata,22,AWS,15,AWS
+role,Cataloging & Metadata,22,EZproxy,16,EZproxy
+role,Cataloging & Metadata,22,JSON,17,JSON
+role,Cataloging & Metadata,22,LibGuides,18,LibGuides
+role,Cataloging & Metadata,22,XML,19,XML
+role,Cataloging & Metadata,22,Adobe Creative Cloud,20,Adobe Creative Cloud
+role,Cataloging & Metadata,22,Azure,21,Azure
+role,Cataloging & Metadata,22,Digital Commons,22,Digital Commons
+role,Cataloging & Metadata,22,FOLIO,23,FOLIO
+role,Cataloging & Metadata,22,Google Workspace,24,Google Workspace
+role,Cataloging & Metadata,22,Koha,25,Koha
+role,Cataloging & Metadata,22,Microsoft Power BI,26,Microsoft Power BI
+role,Cataloging & Metadata,22,OAI-PMH,27,OAI-PMH
+role,Cataloging & Metadata,22,Canvas,28,Canvas
+role,Cataloging & Metadata,22,Millennium,29,Millennium
+role,"Collection, Acquisitions & Circulation",23,MS Access/Office/Excel,1,Microsoft Office
+role,"Collection, Acquisitions & Circulation",23,MS Access/Office/Excel,1,Microsoft Access
+role,"Collection, Acquisitions & Circulation",23,MS Access/Office/Excel,1,Microsoft Excel
+role,"Collection, Acquisitions & Circulation",23,Alma/Ex Libris/Primo,2,Alma/ExLibris/Primo
+role,"Collection, Acquisitions & Circulation",23,FOLIO,3,FOLIO
+role,"Collection, Acquisitions & Circulation",23,HTML/CSS,4,CSS
+role,"Collection, Acquisitions & Circulation",23,HTML/CSS,4,HTML
+role,"Collection, Acquisitions & Circulation",23,EZproxy,5,EZproxy
+role,"Collection, Acquisitions & Circulation",23,MARC,6,MARC
+role,"Collection, Acquisitions & Circulation",23,Microsoft Power BI,7,Microsoft Power BI
+role,"Collection, Acquisitions & Circulation",23,LibGuides,8,LibGuides
+role,"Collection, Acquisitions & Circulation",23,SharePoint,9,Microsoft SharePoint
+role,"Collection, Acquisitions & Circulation",23,Google Workspace,10,Google Workspace
+role,"Collection, Acquisitions & Circulation",23,LCC,11,LCC
+role,"Collection, Acquisitions & Circulation",23,SQL,12,SQL
+role,"Collection, Acquisitions & Circulation",23,Adobe Creative Cloud,13,Adobe Creative Cloud
+role,"Collection, Acquisitions & Circulation",23,ArchivesSpace,14,ArchivesSpace
+role,"Collection, Acquisitions & Circulation",23,Google Analytics,15,Google Analytics
+role,"Collection, Acquisitions & Circulation",23,Koha,16,Koha
+role,"Collection, Acquisitions & Circulation",23,Python/R,17,R
+role,"Collection, Acquisitions & Circulation",23,Python/R,17,Python
+role,"Collection, Acquisitions & Circulation",23,Sierra,18,Sierra
+role,"Collection, Acquisitions & Circulation",23,AACR2,19,AACR2
+role,"Collection, Acquisitions & Circulation",23,Blackboard,20,Blackboard
+role,"Collection, Acquisitions & Circulation",23,Canvas,21,Canvas
+role,"Collection, Acquisitions & Circulation",23,Digital Commons,22,Digital Commons
+role,"Collection, Acquisitions & Circulation",23,Omeka,23,Omeka
+role,"Collection, Acquisitions & Circulation",23,Preservica,24,Preservica
+role,"Collection, Acquisitions & Circulation",23,RDA,25,RDA
+role,"Collection, Acquisitions & Circulation",23,ServiceNow AI,26,ServiceNow
+role,"Collection, Acquisitions & Circulation",23,Tableau,27,Tableau
+role,"Collection, Acquisitions & Circulation",23,XML,28,XML
+role,"Collection, Acquisitions & Circulation",23,Zoom,29,Zoom
+role,Data Management & Analysis,24,MS Office/Access/Excel,1,Microsoft Office
+role,Data Management & Analysis,24,MS Office/Access/Excel,1,Microsoft Excel
+role,Data Management & Analysis,24,MS Office/Access/Excel,1,Microsoft Access
+role,Data Management & Analysis,24,SQL,2,SQL
+role,Data Management & Analysis,24,Python/R,3,R
+role,Data Management & Analysis,24,Python/R,3,Python
+role,Data Management & Analysis,24,Microsoft Power BI,4,Microsoft Power BI
+role,Data Management & Analysis,24,Tableau,5,Tableau
+role,Data Management & Analysis,24,Azure,6,Azure
+role,Data Management & Analysis,24,ArcGIS,7,ArcGIS
+role,Data Management & Analysis,24,AWS,8,AWS
+role,Data Management & Analysis,24,HTML,9,HTML
+role,Data Management & Analysis,24,Linux,10,Linux
+role,Data Management & Analysis,24,SPSS,11,SPSS
+role,Data Management & Analysis,24,Bash/Shell,12,Bash/Shell
+role,Data Management & Analysis,24,CSS,13,CSS
+role,Data Management & Analysis,24,Digital Commons,14,Digital Commons
+role,Data Management & Analysis,24,Google Cloud,15,Google Cloud
+role,Data Management & Analysis,24,Java,16,Java
+role,Data Management & Analysis,24,SAS,17,SAS
+role,Data Management & Analysis,24,DSpace,18,DSpace
+role,Data Management & Analysis,24,Git,19,Git
+role,Data Management & Analysis,24,Google Analytics,20,Google Analytics
+role,Data Management & Analysis,24,Google Workspace,21,Google Workspace
+role,Data Management & Analysis,24,Islandora,22,Islandora
+role,Data Management & Analysis,24,JavaScript,23,JavaScript
+role,Data Management & Analysis,24,PHP,24,PHP
+role,Data Management & Analysis,24,Stata,25,Stata
+role,Data Management & Analysis,24,Zoom,26,Zoom
+role,Data Management & Analysis,24,Zotero,27,Zotero
+role,"Digital Initiatives, Integration & Management",25,MS Office/Access/Excel,1,Microsoft Excel
+role,"Digital Initiatives, Integration & Management",25,MS Office/Access/Excel,1,Microsoft Access
+role,"Digital Initiatives, Integration & Management",25,MS Office/Access/Excel,1,Microsoft Office
+role,"Digital Initiatives, Integration & Management",25,Adobe Creative Cloud,2,Adobe Creative Cloud
+role,"Digital Initiatives, Integration & Management",25,Git,3,Git
+role,"Digital Initiatives, Integration & Management",25,JSON,4,JSON
+role,"Digital Initiatives, Integration & Management",25,MARC,5,MARC
+role,"Digital Initiatives, Integration & Management",25,Dublin Core,6,Dublin Core
+role,"Digital Initiatives, Integration & Management",25,XML,7,XML
+role,"Digital Initiatives, Integration & Management",25,SQL,8,SQL
+role,"Digital Initiatives, Integration & Management",25,Alma/Ex Libris/Primo,9,Alma/ExLibris/Primo
+role,"Digital Initiatives, Integration & Management",25,EAD,10,EAD
+role,"Digital Initiatives, Integration & Management",25,HTML/CSS,11,CSS
+role,"Digital Initiatives, Integration & Management",25,HTML/CSS,11,HTML
+role,"Digital Initiatives, Integration & Management",25,Python/R,12,Python
+role,"Digital Initiatives, Integration & Management",25,Python/R,12,R
+role,"Digital Initiatives, Integration & Management",25,Archivematica,13,Archivematica
+role,"Digital Initiatives, Integration & Management",25,DSpace,14,DSpace
+role,"Digital Initiatives, Integration & Management",25,Docker,15,Docker
+role,"Digital Initiatives, Integration & Management",25,Islandora,16,Islandora
+role,"Digital Initiatives, Integration & Management",25,Java,17,Java
+role,"Digital Initiatives, Integration & Management",25,PHP,18,PHP
+role,"Digital Initiatives, Integration & Management",25,JavaScript,19,JavaScript
+role,"Digital Initiatives, Integration & Management",25,LCSH,20,LCSH
+role,"Digital Initiatives, Integration & Management",25,Microsoft Power BI,21,Microsoft Power BI
+role,"Digital Initiatives, Integration & Management",25,OCLC,22,OCLC
+role,"Digital Initiatives, Integration & Management",25,Preservica,23,Preservica
+role,"Digital Initiatives, Integration & Management",25,Slack,24,Slack
+role,"Digital Initiatives, Integration & Management",25,Tableau,25,Tableau
+role,"Digital Initiatives, Integration & Management",25,Zoom,26,Zoom
+role,Information Management,26,MS Access/Office/Excel,1,Microsoft Excel
+role,Information Management,26,MS Access/Office/Excel,1,Microsoft Office
+role,Information Management,26,MS Access/Office/Excel,1,Microsoft Access
+role,Information Management,26,SharePoint,2,Microsoft SharePoint
+role,Information Management,26,Adobe Creative Cloud,3,Adobe Creative Cloud
+role,Information Management,26,HTML,4,HTML
+role,Information Management,26,Google Workspace,5,Google Workspace
+role,Information Management,26,R,6,R
+role,Information Management,26,Salesforce,7,Salesforce
+role,Information Management,26,Zoom,8,Zoom
+role,Information Management,26,Microsoft Power BI,9,Microsoft Power BI
+role,Information Management,26,SQL,10,SQL
+role,Information Management,26,ServiceNow AI,11,ServiceNow
+role,Information Systems & Technology,27,MS Access/Office/Excel,1,Microsoft Office
+role,Information Systems & Technology,27,MS Access/Office/Excel,1,Microsoft Excel
+role,Information Systems & Technology,27,MS Access/Office/Excel,1,Microsoft Access
+role,Information Systems & Technology,27,HTML/CSS,2,CSS
+role,Information Systems & Technology,27,HTML/CSS,2,HTML
+role,Information Systems & Technology,27,Python,3,Python
+role,Information Systems & Technology,27,Alma/Ex Libris/Primo,4,Alma/ExLibris/Primo
+role,Information Systems & Technology,27,Docker,5,Docker
+role,Information Systems & Technology,27,Linux,6,Linux
+role,Information Systems & Technology,27,JavaScript,7,JavaScript
+role,Information Systems & Technology,27,Koha,8,Koha
+role,Information Systems & Technology,27,SQL,9,SQL
+role,Information Systems & Technology,27,Bash/Shell,10,Bash/Shell
+role,Information Systems & Technology,27,EZproxy,11,EZproxy
+role,Information Systems & Technology,27,MARC,12,MARC
+role,Information Systems & Technology,27,OCLC,13,OCLC
+role,Information Systems & Technology,27,PHP/R,14,R
+role,Information Systems & Technology,27,PHP/R,14,PHP
+role,Information Systems & Technology,27,Sierra,15,Sierra
+role,Information Systems & Technology,27,AWS,16,AWS
+role,Information Systems & Technology,27,Azure,17,Azure
+role,Information Systems & Technology,27,Google Cloud,18,Google Cloud
+role,Information Systems & Technology,27,JSON,19,JSON
+role,Information Systems & Technology,27,Java,20,Java
+role,Information Systems & Technology,27,Microsoft Power BI,21,Microsoft Power BI
+role,Information Systems & Technology,27,RDA,22,RDA
+role,Information Systems & Technology,27,SharePoint,23,Microsoft SharePoint
+role,Information Systems & Technology,27,Tableau,24,Tableau
+role,Information Systems & Technology,27,XML,25,XML
+role,"Leadership, Management & Administration",28,MS Access/Office/Excel,1,Microsoft Access
+role,"Leadership, Management & Administration",28,MS Access/Office/Excel,1,Microsoft Office
+role,"Leadership, Management & Administration",28,MS Access/Office/Excel,1,Microsoft Excel
+role,"Leadership, Management & Administration",28,Adobe Creative Cloud,2,Adobe Creative Cloud
+role,"Leadership, Management & Administration",28,Alma/Ex Libris/Primo,3,Alma/ExLibris/Primo
+role,"Leadership, Management & Administration",28,Salesforce,4,Salesforce
+role,"Leadership, Management & Administration",28,Google Workspace,5,Google Workspace
+role,"Leadership, Management & Administration",28,SharePoint,6,Microsoft SharePoint
+role,"Leadership, Management & Administration",28,Canvas,7,Canvas
+role,"Leadership, Management & Administration",28,AWS,8,AWS
+role,"Leadership, Management & Administration",28,Digital Commons,9,Digital Commons
+role,"Leadership, Management & Administration",28,FOLIO,10,FOLIO
+role,"Leadership, Management & Administration",28,Koha,11,Koha
+role,"Leadership, Management & Administration",28,Microsoft Power BI,12,Microsoft Power BI
+role,"Leadership, Management & Administration",28,OCLC,13,OCLC
+role,"Leadership, Management & Administration",28,Tableau,14,Tableau
+role,"Leadership, Management & Administration",28,ArchivesSpace,15,ArchivesSpace
+role,"Leadership, Management & Administration",28,CONTENTdm,16,CONTENTdm
+role,"Leadership, Management & Administration",28,EZproxy,17,EZproxy
+role,"Leadership, Management & Administration",28,Java,18,Java
+role,"Leadership, Management & Administration",28,LCC,19,LCC
+role,"Leadership, Management & Administration",28,LCSH,20,LCSH
+role,"Leadership, Management & Administration",28,LibGuides,21,LibGuides
+role,"Leadership, Management & Administration",28,MARC,22,MARC
+role,"Leadership, Management & Administration",28,Python/R,23,R
+role,"Leadership, Management & Administration",28,Python/R,23,Python
+role,"Leadership, Management & Administration",28,SQL,24,SQL
+role,"Leadership, Management & Administration",28,ServiceNow AI,25,ServiceNow
+role,"Leadership, Management & Administration",28,Sierra,26,Sierra
+role,"Leadership, Management & Administration",28,Slack,27,Slack
+role,"Leadership, Management & Administration",28,XML,28,XML
+role,"Leadership, Management & Administration",28,Zoom,29,Zoom
+role,"Outreach, Programming & Instruction",29,Microsoft Teams,1,Microsoft Teams
+role,"Outreach, Programming & Instruction",29,Microsoft Excel,2,Microsoft Excel
+role,"Outreach, Programming & Instruction",29,Microsoft Word,3,Microsoft Word
+role,"Outreach, Programming & Instruction",29,Python,4,Python
+role,"Outreach, Programming & Instruction",29,R,5,R
+role,"Outreach, Programming & Instruction",29,Canvas LMS,6,Canvas
+role,"Outreach, Programming & Instruction",29,HTML/CSS,7,HTML
+role,"Outreach, Programming & Instruction",29,HTML/CSS,7,CSS
+role,"Outreach, Programming & Instruction",29,LibGuides,8,LibGuides
+role,"Outreach, Programming & Instruction",29,Zoom,9,Zoom
+role,"Outreach, Programming & Instruction",29,Sierra ILS,10,Sierra
+role,"Outreach, Programming & Instruction",29,OCLC,11,OCLC
+role,"Outreach, Programming & Instruction",29,Alma/Primo,12,Alma/ExLibris/Primo
+role,"Outreach, Programming & Instruction",29,Git,13,Git
+role,"Outreach, Programming & Instruction",29,Google Workspace,14,Google Workspace
+role,"Outreach, Programming & Instruction",29,Blackboard,15,Blackboard
+role,"Outreach, Programming & Instruction",29,LibAnswers,16,LibAnswers
+role,"Outreach, Programming & Instruction",29,TensorFlow,17,TensorFlow
+role,"Outreach, Programming & Instruction",29,Moodle,18,Moodle
+role,"Outreach, Programming & Instruction",29,JavaScript,19,JavaScript
+role,"Outreach, Programming & Instruction",29,Microsoft PowerPoint,20,Microsoft PowerPoint
+role,"Outreach, Programming & Instruction",29,D2L Brightspace,21,D2L Brightspace
+role,"Outreach, Programming & Instruction",29,MATLAB,22,MATLAB
+role,"Outreach, Programming & Instruction",29,Power BI,23,Microsoft Power BI
+role,"Outreach, Programming & Instruction",29,Node.js,24,Node.js
+role,"Outreach, Programming & Instruction",29,WordPress,25,WordPress
+role,Reference & Research,30,MS Office/Excel,1,Microsoft Office
+role,Reference & Research,30,MS Office/Excel,1,Microsoft Excel
+role,Reference & Research,30,Zoom,2,Zoom
+role,Reference & Research,30,Alma/Ex Libris/Primo,3,Alma/ExLibris/Primo
+role,Reference & Research,30,Canvas,4,Canvas
+role,Reference & Research,30,Digital Commons,5,Digital Commons
+role,Reference & Research,30,LibGuides,6,LibGuides
+role,Reference & Research,30,Python,7,Python
+role,Reference & Research,30,HTML/CSS,8,HTML
+role,Reference & Research,30,HTML/CSS,8,CSS
+role,Reference & Research,30,Java,9,Java
+role,Reference & Research,30,Koha,10,Koha
+role,Reference & Research,30,Slack,11,Slack
+role,Reference & Research,30,Adobe Creative Cloud,12,Adobe Creative Cloud
+role,Reference & Research,30,Mendeley,13,Mendeley
+role,Reference & Research,30,OCLC,14,OCLC
+role,Reference & Research,30,PHP/R,15,R
+role,Reference & Research,30,PHP/R,15,PHP
+role,Reference & Research,30,Blackboard,16,Blackboard
+role,Reference & Research,30,Docker,17,Docker
+role,Reference & Research,30,Git,18,Git
+role,Reference & Research,30,Google Workspace,19,Google Workspace
+role,Reference & Research,30,MARC,20,MARC
+role,Reference & Research,30,Omeka,21,Omeka
+role,Reference & Research,30,SPSS,22,SPSS
+role,Reference & Research,30,SQL,23,SQL
+role,Reference & Research,30,SharePoint,24,Microsoft SharePoint
+role,Reference & Research,30,Tableau,25,Tableau
+role,Reference & Research,30,XML,26,XML
+role,Reference & Research,30,Zotero,27,Zotero
+role,"Web Services, User Experience & Social Media",31,MS Office/Access/Excel,1,Microsoft Office
+role,"Web Services, User Experience & Social Media",31,MS Office/Access/Excel,1,Microsoft Access
+role,"Web Services, User Experience & Social Media",31,MS Office/Access/Excel,1,Microsoft Excel
+role,"Web Services, User Experience & Social Media",31,HTML/CSS,2,HTML
+role,"Web Services, User Experience & Social Media",31,HTML/CSS,2,CSS
+role,"Web Services, User Experience & Social Media",31,Adobe Creative Cloud,3,Adobe Creative Cloud
+role,"Web Services, User Experience & Social Media",31,Google Analytics,4,Google Analytics
+role,"Web Services, User Experience & Social Media",31,JavaScript,5,JavaScript
+role,"Web Services, User Experience & Social Media",31,Java,6,Java
+role,"Web Services, User Experience & Social Media",31,PHP,7,PHP
+role,"Web Services, User Experience & Social Media",31,SQL,8,SQL
+role,"Web Services, User Experience & Social Media",31,XML,9,XML
+role,"Web Services, User Experience & Social Media",31,Alma/Ex Libris/Primo,10,Alma/ExLibris/Primo
+role,"Web Services, User Experience & Social Media",31,Linux,11,Linux
+role,"Web Services, User Experience & Social Media",31,Python,12,Python
+role,"Web Services, User Experience & Social Media",31,Microsoft Power BI,13,Microsoft Power BI
+role,"Web Services, User Experience & Social Media",31,Google Cloud,14,Google Cloud
+role,"Web Services, User Experience & Social Media",31,Git,15,Git
+role,"Web Services, User Experience & Social Media",31,JSON,16,JSON
+role,"Web Services, User Experience & Social Media",31,Omeka,17,Omeka
+role,"Web Services, User Experience & Social Media",31,ArchivesSpace,18,ArchivesSpace
+role,"Web Services, User Experience & Social Media",31,Google Workspace,19,Google Workspace
+role,"Web Services, User Experience & Social Media",31,OCLC,20,OCLC
+role,"Web Services, User Experience & Social Media",31,Preservica,21,Preservica
+role,"Web Services, User Experience & Social Media",31,Bash/Shell,22,Bash/Shell
+role,"Web Services, User Experience & Social Media",31,DACS,23,DACS
+role,"Web Services, User Experience & Social Media",31,Digital Commons,24,Digital Commons
+role,"Web Services, User Experience & Social Media",31,LibGuides,25,LibGuides
+role,"Web Services, User Experience & Social Media",31,MARC,26,MARC
+role,"Web Services, User Experience & Social Media",31,Salesforce,27,Salesforce
+role,"Web Services, User Experience & Social Media",31,Slack,28,Slack
+role,"Web Services, User Experience & Social Media",31,Zoom,29,Zoom
+org_type,"Academic: College, University & Research Libraries",33,Alma/ExLibris/Primo,1,Alma/ExLibris/Primo
+org_type,"Academic: College, University & Research Libraries",33,Microsoft Office,2,Microsoft Office
+org_type,"Academic: College, University & Research Libraries",33,Microsoft Excel,3,Microsoft Excel
+org_type,"Academic: College, University & Research Libraries",33,Springshare/LibGuides,4,LibGuides
+org_type,"Academic: College, University & Research Libraries",33,ArchivesSpace,5,ArchivesSpace
+org_type,"Academic: College, University & Research Libraries",33,Python/R,6,R
+org_type,"Academic: College, University & Research Libraries",33,Python/R,6,Python
+org_type,"Academic: College, University & Research Libraries",33,HTML/CSS,7,HTML
+org_type,"Academic: College, University & Research Libraries",33,HTML/CSS,7,CSS
+org_type,"Academic: College, University & Research Libraries",33,XML,8,XML
+org_type,"Academic: College, University & Research Libraries",33,OCLC Connexion,9,OCLC
+org_type,"Academic: College, University & Research Libraries",33,FOLIO,10,FOLIO
+org_type,"Academic: College, University & Research Libraries",33,Java,11,Java
+org_type,"Academic: College, University & Research Libraries",33,CONTENTdm,12,CONTENTdm
+org_type,"Academic: College, University & Research Libraries",33,Islandora,13,Islandora
+org_type,"Academic: College, University & Research Libraries",33,Omeka,14,Omeka
+org_type,"Academic: College, University & Research Libraries",33,Zoom,15,Zoom
+org_type,"Academic: College, University & Research Libraries",33,DSpace,16,DSpace
+org_type,"Academic: College, University & Research Libraries",33,OpenRefine,17,OpenRefine
+org_type,"Academic: College, University & Research Libraries",33,SQL,18,SQL
+org_type,"Academic: College, University & Research Libraries",33,Aeon,19,Aeon
+org_type,"Academic: College, University & Research Libraries",33,JSON,20,JSON
+org_type,"Academic: College, University & Research Libraries",33,JavaScript,21,JavaScript
+org_type,"Academic: College, University & Research Libraries",33,MARCEdit,22,MarcEdit
+org_type,"Academic: College, University & Research Libraries",33,Microsoft Word,23,Microsoft Word
+org_type,"Academic: College, University & Research Libraries",33,Preservica,24,Preservica
+org_type,"Academic: College, University & Research Libraries",33,PHP,25,PHP
+org_type,"Academic: College, University & Research Libraries",33,Adobe Photoshop,26,Adobe Photoshop
+org_type,"Academic: College, University & Research Libraries",33,Adobe Photoshop,26,Adobe Creative Cloud
+org_type,"Academic: College, University & Research Libraries",33,Google Workspace,27,Google Workspace
+org_type,"Archives, Museums & Cultural Organizations",34,Microsoft Office,1,Microsoft Office
+org_type,"Archives, Museums & Cultural Organizations",34,Microsoft Excel,2,Microsoft Excel
+org_type,"Archives, Museums & Cultural Organizations",34,ArchivesSpace,3,ArchivesSpace
+org_type,"Archives, Museums & Cultural Organizations",34,Adobe Photoshop,4,Adobe Creative Cloud
+org_type,"Archives, Museums & Cultural Organizations",34,Adobe Photoshop,4,Adobe Photoshop
+org_type,"Archives, Museums & Cultural Organizations",34,Zoom,5,Zoom
+org_type,"Archives, Museums & Cultural Organizations",34,Adobe Acrobat,6,Adobe Acrobat
+org_type,"Archives, Museums & Cultural Organizations",34,Google Workspace,7,Google Workspace
+org_type,"Archives, Museums & Cultural Organizations",34,Microsoft Teams,8,Microsoft Teams
+org_type,"Archives, Museums & Cultural Organizations",34,Microsoft Word,9,Microsoft Word
+org_type,"Archives, Museums & Cultural Organizations",34,Python/R,10,R
+org_type,"Archives, Museums & Cultural Organizations",34,Python/R,10,Python
+org_type,"Archives, Museums & Cultural Organizations",34,XML,11,XML
+org_type,"Archives, Museums & Cultural Organizations",34,Alma/ExLibris/Primo,12,Alma/ExLibris/Primo
+org_type,"Archives, Museums & Cultural Organizations",34,Drupal,13,Drupal
+org_type,"Archives, Museums & Cultural Organizations",34,Google Analytics,14,Google Analytics
+org_type,"Archives, Museums & Cultural Organizations",34,Adobe Illustrator,15,Adobe Illustrator
+org_type,"Archives, Museums & Cultural Organizations",34,JSON,16,JSON
+org_type,"Archives, Museums & Cultural Organizations",34,Koha,17,Koha
+org_type,"Archives, Museums & Cultural Organizations",34,MARCEdit,18,MarcEdit
+org_type,"Archives, Museums & Cultural Organizations",34,Microsoft Power BI,19,Microsoft Power BI
+org_type,"Archives, Museums & Cultural Organizations",34,Microsoft PowerPoint,20,Microsoft PowerPoint
+org_type,"Archives, Museums & Cultural Organizations",34,Microsoft SQL Server,21,Microsoft SQL Server
+org_type,"Archives, Museums & Cultural Organizations",34,OCLC Connexion,22,OCLC
+org_type,"Archives, Museums & Cultural Organizations",34,Omeka,23,Omeka
+org_type,"Archives, Museums & Cultural Organizations",34,OpenRefine,24,OpenRefine
+org_type,"Archives, Museums & Cultural Organizations",34,Preservica,25,Preservica
+org_type,"Archives, Museums & Cultural Organizations",34,SQL,26,SQL
+org_type,"Archives, Museums & Cultural Organizations",34,Springshare/LibGuides,27,LibGuides
+org_type,Corporate Organizations & Business Libraries,35,Microsoft Office,1,Microsoft Office
+org_type,Corporate Organizations & Business Libraries,35,Microsoft Excel,2,Microsoft Excel
+org_type,Corporate Organizations & Business Libraries,35,HTML/CSS,3,HTML
+org_type,Corporate Organizations & Business Libraries,35,HTML/CSS,3,CSS
+org_type,Corporate Organizations & Business Libraries,35,SQL,4,SQL
+org_type,Corporate Organizations & Business Libraries,35,Microsoft Power BI,5,Microsoft Power BI
+org_type,Corporate Organizations & Business Libraries,35,Adobe Photoshop,6,Adobe Creative Cloud
+org_type,Corporate Organizations & Business Libraries,35,Adobe Photoshop,6,Adobe Photoshop
+org_type,Corporate Organizations & Business Libraries,35,Python,7,Python
+org_type,Corporate Organizations & Business Libraries,35,Google Analytics,8,Google Analytics
+org_type,Corporate Organizations & Business Libraries,35,Alma/ExLibris/Primo,9,Alma/ExLibris/Primo
+org_type,Corporate Organizations & Business Libraries,35,Java,10,Java
+org_type,Corporate Organizations & Business Libraries,35,Tableau,11,Tableau
+org_type,Corporate Organizations & Business Libraries,35,Adobe Illustrator,12,Adobe Illustrator
+org_type,Corporate Organizations & Business Libraries,35,Microsoft SharePoint,13,Microsoft SharePoint
+org_type,Corporate Organizations & Business Libraries,35,XML,14,XML
+org_type,Corporate Organizations & Business Libraries,35,JavaScript,15,JavaScript
+org_type,Corporate Organizations & Business Libraries,35,AWS,16,AWS
+org_type,Corporate Organizations & Business Libraries,35,Drupal,18,Drupal
+org_type,Corporate Organizations & Business Libraries,35,JSON,19,JSON
+org_type,Corporate Organizations & Business Libraries,35,Qualtrics,20,Qualtrics
+org_type,Corporate Organizations & Business Libraries,35,Adobe Acrobat,21,Adobe Acrobat
+org_type,Corporate Organizations & Business Libraries,35,Google Workspace,22,Google Workspace
+org_type,Corporate Organizations & Business Libraries,35,Microsoft PowerPoint,23,Microsoft PowerPoint
+org_type,Corporate Organizations & Business Libraries,35,Springshare/LibGuides,24,LibGuides
+org_type,Corporate Organizations & Business Libraries,35,ArcGIS,25,ArcGIS
+org_type,Corporate Organizations & Business Libraries,35,ArchivesSpace,26,ArchivesSpace
+org_type,Corporate Organizations & Business Libraries,35,Azure,27,Azure
+org_type,Corporate Organizations & Business Libraries,35,Google Cloud,28,Google Cloud
+org_type,Corporate Organizations & Business Libraries,35,Adobe InDesign,29,Adobe InDesign
+org_type,Government (Federal/State) Agencies & Libraries,36,Microsoft Office,1,Microsoft Office
+org_type,Government (Federal/State) Agencies & Libraries,36,HTML/CSS,2,HTML
+org_type,Government (Federal/State) Agencies & Libraries,36,HTML/CSS,2,CSS
+org_type,Government (Federal/State) Agencies & Libraries,36,Microsoft Excel,3,Microsoft Excel
+org_type,Government (Federal/State) Agencies & Libraries,36,Google Analytics,4,Google Analytics
+org_type,Government (Federal/State) Agencies & Libraries,36,Drupal,5,Drupal
+org_type,Government (Federal/State) Agencies & Libraries,36,Microsoft Power BI,6,Microsoft Power BI
+org_type,Government (Federal/State) Agencies & Libraries,36,SQL,7,SQL
+org_type,Government (Federal/State) Agencies & Libraries,36,Python/R,8,Python
+org_type,Government (Federal/State) Agencies & Libraries,36,Python/R,8,R
+org_type,Government (Federal/State) Agencies & Libraries,36,Microsoft Word,9,Microsoft Word
+org_type,Government (Federal/State) Agencies & Libraries,36,PHP,10,PHP
+org_type,Government (Federal/State) Agencies & Libraries,36,Photoshop,11,Adobe Photoshop
+org_type,Government (Federal/State) Agencies & Libraries,36,Photoshop,11,Adobe Creative Cloud
+org_type,Government (Federal/State) Agencies & Libraries,36,Adobe Illustrator,12,Adobe Illustrator
+org_type,Government (Federal/State) Agencies & Libraries,36,ArcGIS,13,ArcGIS
+org_type,Government (Federal/State) Agencies & Libraries,36,ArchivesSpace,14,ArchivesSpace
+org_type,Government (Federal/State) Agencies & Libraries,36,Adobe Acrobat,15,Adobe Acrobat
+org_type,Government (Federal/State) Agencies & Libraries,36,Alma/ExLibris/Primo,16,Alma/ExLibris/Primo
+org_type,Government (Federal/State) Agencies & Libraries,36,Azure,17,Azure
+org_type,Government (Federal/State) Agencies & Libraries,36,JSON,18,JSON
+org_type,Government (Federal/State) Agencies & Libraries,36,Koha,19,Koha
+org_type,Government (Federal/State) Agencies & Libraries,36,Microsoft SQL Server,20,Microsoft SQL Server
+org_type,Government (Federal/State) Agencies & Libraries,36,Microsoft Teams,21,Microsoft Teams
+org_type,Government (Federal/State) Agencies & Libraries,36,XML,22,XML
+org_type,Government (Federal/State) Agencies & Libraries,36,Google Cloud,23,Google Cloud
+org_type,Government (Federal/State) Agencies & Libraries,36,InDesign,24,Adobe InDesign
+org_type,Government (Federal/State) Agencies & Libraries,36,JavaScript,25,JavaScript
+org_type,Government (Federal/State) Agencies & Libraries,36,Microsoft Access,26,Microsoft Access
+org_type,Government (Federal/State) Agencies & Libraries,36,Microsoft PowerPoint,27,Microsoft PowerPoint
+org_type,Government (Federal/State) Agencies & Libraries,36,Microsoft SharePoint,28,Microsoft SharePoint
+org_type,Government (Federal/State) Agencies & Libraries,36,OCLC Connexion,29,OCLC
+org_type,Government (Federal/State) Agencies & Libraries,36,Qualtrics,30,Qualtrics
+org_type,Government (Federal/State) Agencies & Libraries,36,Tableau,31,Tableau
+org_type,K-12 School Libraries,37,Google Workspace,1,Google Workspace
+org_type,K-12 School Libraries,37,Microsoft Office,2,Microsoft Office
+org_type,K-12 School Libraries,37,Microsoft Excel,3,Microsoft Excel
+org_type,K-12 School Libraries,37,Microsoft PowerPoint,4,Microsoft PowerPoint
+org_type,K-12 School Libraries,37,ArchivesSpace,5,ArchivesSpace
+org_type,K-12 School Libraries,37,Koha,6,Koha
+org_type,K-12 School Libraries,37,Microsoft Word,7,Microsoft Word
+org_type,K-12 School Libraries,37,Preservica,8,Preservica
+org_type,K-12 School Libraries,37,Springshare/LibGuides,9,LibGuides
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Microsoft Excel,1,Microsoft Excel
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Microsoft Office,2,Microsoft Office
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Springshare/LibGuides,3,LibGuides
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Microsoft SharePoint,4,Microsoft SharePoint
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Alma/ExLibris/Primo,5,Alma/ExLibris/Primo
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,CONTENTdm,6,CONTENTdm
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Microsoft Word,7,Microsoft Word
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,OCLC Connexion,8,OCLC
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,ArchivesSpace,9,ArchivesSpace
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,DSpace,10,DSpace
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Islandora,11,Islandora
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Koha,12,Koha
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,MARCEdit,13,MarcEdit
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Microsoft Power BI,14,Microsoft Power BI
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Microsoft PowerPoint,15,Microsoft PowerPoint
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Omeka,16,Omeka
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Tableau,17,Tableau
+org_type,"Legal: Academic, Government & Private Practice Libraries",38,Zoom,18,Zoom
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Alma/ExLibris/Primo,1,Alma/ExLibris/Primo
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Microsoft Office,2,Microsoft Office
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,ArchivesSpace,3,ArchivesSpace
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Springshare/LibGuides,4,LibGuides
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Koha,5,Koha
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Microsoft Excel,6,Microsoft Excel
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Omeka,7,Omeka
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Preservica,8,Preservica
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Python/R,9,R
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Python/R,9,Python
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,SPSS,10,SPSS
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,AtoM,11,AtoM
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,CONTENTdm,12,CONTENTdm
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,DSpace,13,DSpace
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,HTML/CSS,14,CSS
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,HTML/CSS,14,HTML
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Islandora,15,Islandora
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Java,16,Java
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Microsoft Power BI,17,Microsoft Power BI
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Microsoft Word,18,Microsoft Word
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,PHP,19,PHP
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Qualtrics,20,Qualtrics
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,SAS,21,SAS
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,SQL,22,SQL
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Samvera,23,Samvera
+org_type,"Medical, Pharmaceutical & Health Science Libraries",39,Tableau,24,Tableau
+org_type,Public Libraries,40,Microsoft Office,1,Microsoft Office
+org_type,Public Libraries,40,Microsoft Excel,2,Microsoft Excel
+org_type,Public Libraries,40,Sierra,3,Sierra
+org_type,Public Libraries,40,Google Workspace,4,Google Workspace
+org_type,Public Libraries,40,Koha,5,Koha
+org_type,Public Libraries,40,Microsoft Teams,6,Microsoft Teams
+org_type,Public Libraries,40,XML,7,XML
+org_type,Public Libraries,40,AWS,8,AWS
+org_type,Public Libraries,40,Drupal,9,Drupal
+org_type,Public Libraries,40,HTML/CSS,10,HTML
+org_type,Public Libraries,40,HTML/CSS,10,CSS
+org_type,Public Libraries,40,JSON,11,JSON
+org_type,Public Libraries,40,Microsoft PowerPoint,12,Microsoft PowerPoint
+org_type,Public Libraries,40,Microsoft Word,13,Microsoft Word
+org_type,Public Libraries,40,Python/R,14,Python
+org_type,Public Libraries,40,Python/R,14,R
+org_type,Public Libraries,40,SQL,15,SQL
+org_type,Public Libraries,40,Zoom,16,Zoom
+org_type,Public Libraries,40,Adobe Acrobat,17,Adobe Acrobat
+org_type,Public Libraries,40,Adobe Acrobat,17,Adobe Creative Cloud
+org_type,Public Libraries,40,Aeon,18,Aeon
+org_type,Public Libraries,40,ArchivesSpace,19,ArchivesSpace
+org_type,Public Libraries,40,Google Analytics,20,Google Analytics
+org_type,Public Libraries,40,Google Cloud,21,Google Cloud
+org_type,Public Libraries,40,Illustrator,22,Adobe Illustrator
+org_type,Public Libraries,40,JavaScript,23,JavaScript
+org_type,Public Libraries,40,MARCEdit,24,MarcEdit
+org_type,Public Libraries,40,Microsoft SharePoint,25,Microsoft SharePoint
+org_type,Public Libraries,40,OpenRefine,26,OpenRefine
+org_type,Public Libraries,40,PHP,27,PHP
+org_type,Public Libraries,40,Photoshop,28,Adobe Photoshop
+org_type,Public Libraries,40,WordPress,29,WordPress

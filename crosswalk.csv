@@ -1,0 +1,118 @@
+technology_raw,skill_canonical,note
+AACR2,AACR2,Identity (no normalization needed)
+AWS,AWS,Identity (no normalization needed)
+Adobe Acrobat,Adobe Acrobat,Acrobat ships in CC subscriptions; family row added
+Adobe Acrobat,Adobe Creative Cloud,Acrobat ships in CC subscriptions; family row added
+Adobe Creative Cloud,Adobe Creative Cloud,Identity (no normalization needed)
+Adobe Illustrator,Adobe Illustrator,Named app + Creative Cloud family row
+Adobe Illustrator,Adobe Creative Cloud,Named app + Creative Cloud family row
+Adobe InDesign,Adobe InDesign,Named app + Creative Cloud family row
+Adobe InDesign,Adobe Creative Cloud,Named app + Creative Cloud family row
+Adobe Photoshop,Adobe Photoshop,Named app + Creative Cloud family row
+Adobe Photoshop,Adobe Creative Cloud,Named app + Creative Cloud family row
+Aeon,Aeon,Identity (no normalization needed)
+Alma/Ex Libris/Primo,Alma/ExLibris/Primo,One Ex Libris ecosystem; spelling variant
+Alma/ExLibris/Primo,Alma/ExLibris/Primo,Canonical spelling
+Alma/Primo,Alma/ExLibris/Primo,"Same ecosystem, shorter name"
+ArcGIS,ArcGIS,Identity (no normalization needed)
+Archivematica,Archivematica,Identity (no normalization needed)
+ArchivesSpace,ArchivesSpace,Identity (no normalization needed)
+AtoM,AtoM,Identity (no normalization needed)
+Azure,Azure,Identity (no normalization needed)
+Bash/Shell,Bash/Shell,Synonyms for one skill (shell scripting); keep as one
+Blackboard,Blackboard,Identity (no normalization needed)
+CONTENTdm,CONTENTdm,Identity (no normalization needed)
+CSS,CSS,Identity (no normalization needed)
+Canvas,Canvas,Identity (no normalization needed)
+Canvas LMS,Canvas,Same LMS
+D2L Brightspace,D2L Brightspace,Identity (no normalization needed)
+DACS,DACS,Identity (no normalization needed)
+DSpace,DSpace,Identity (no normalization needed)
+Digital Commons,Digital Commons,Identity (no normalization needed)
+Docker,Docker,Identity (no normalization needed)
+Drupal,Drupal,Identity (no normalization needed)
+Dublin Core,Dublin Core,Identity (no normalization needed)
+EAD,EAD,Identity (no normalization needed)
+EZproxy,EZproxy,Identity (no normalization needed)
+FOLIO,FOLIO,Identity (no normalization needed)
+Git,Git,Identity (no normalization needed)
+Google Analytics,Google Analytics,Identity (no normalization needed)
+Google Cloud,Google Cloud,Identity (no normalization needed)
+Google Workspace,Google Workspace,Identity (no normalization needed)
+HTML,HTML,Identity (no normalization needed)
+HTML/CSS,HTML,Two distinct skills; split (HTML and CSS also appear alone)
+HTML/CSS,CSS,Two distinct skills; split (HTML and CSS also appear alone)
+Illustrator,Adobe Illustrator,Named app + Creative Cloud family row
+Illustrator,Adobe Creative Cloud,Named app + Creative Cloud family row
+InDesign,Adobe InDesign,Named app + Creative Cloud family row
+InDesign,Adobe Creative Cloud,Named app + Creative Cloud family row
+Islandora,Islandora,Identity (no normalization needed)
+JSON,JSON,Identity (no normalization needed)
+Java,Java,Identity (no normalization needed)
+JavaScript,JavaScript,Identity (no normalization needed)
+Koha,Koha,Identity (no normalization needed)
+LCC,LCC,Identity (no normalization needed)
+LCSH,LCSH,Identity (no normalization needed)
+LibAnswers,LibAnswers,Identity (no normalization needed)
+LibGuides,LibGuides,Identity (no normalization needed)
+Linux,Linux,Identity (no normalization needed)
+MARC,MARC,Identity (no normalization needed)
+MARCEdit,MarcEdit,Spelling variant
+MATLAB,MATLAB,Identity (no normalization needed)
+MS Access/Office/Excel,Microsoft Access,Bundle of distinct products; split
+MS Access/Office/Excel,Microsoft Office,Bundle of distinct products; split
+MS Access/Office/Excel,Microsoft Excel,Bundle of distinct products; split
+MS Office/Access/Excel,Microsoft Access,"Same bundle, different word order; split"
+MS Office/Access/Excel,Microsoft Office,"Same bundle, different word order; split"
+MS Office/Access/Excel,Microsoft Excel,"Same bundle, different word order; split"
+MS Office/Excel,Microsoft Office,Bundle of distinct products; split
+MS Office/Excel,Microsoft Excel,Bundle of distinct products; split
+Mendeley,Mendeley,Identity (no normalization needed)
+Microsoft Access,Microsoft Access,Identity (no normalization needed)
+Microsoft Excel,Microsoft Excel,Identity (no normalization needed)
+Microsoft Office,Microsoft Office,Identity (no normalization needed)
+Microsoft Power BI,Microsoft Power BI,Identity (no normalization needed)
+Microsoft PowerPoint,Microsoft PowerPoint,Identity (no normalization needed)
+Microsoft SQL Server,Microsoft SQL Server,Identity (no normalization needed)
+Microsoft SharePoint,Microsoft SharePoint,Identity (no normalization needed)
+Microsoft Teams,Microsoft Teams,Identity (no normalization needed)
+Microsoft Word,Microsoft Word,Identity (no normalization needed)
+Millennium,Millennium,Identity (no normalization needed)
+Moodle,Moodle,Identity (no normalization needed)
+Node.js,Node.js,Identity (no normalization needed)
+OAI-PMH,OAI-PMH,Identity (no normalization needed)
+OCLC,OCLC,Identity (no normalization needed)
+OCLC Connexion,OCLC,OCLC tooling; unified with generic OCLC mentions
+Omeka,Omeka,Identity (no normalization needed)
+OpenRefine,OpenRefine,Identity (no normalization needed)
+PHP,PHP,Identity (no normalization needed)
+PHP/R,PHP,Alternative languages; split
+PHP/R,R,Alternative languages; split
+Photoshop,Adobe Photoshop,Named app + Creative Cloud family row
+Photoshop,Adobe Creative Cloud,Named app + Creative Cloud family row
+Power BI,Microsoft Power BI,Same product
+Preservica,Preservica,Identity (no normalization needed)
+Python,Python,Identity (no normalization needed)
+Python/R,Python,Alternative languages; split (others list them separately)
+Python/R,R,Alternative languages; split (others list them separately)
+Qualtrics,Qualtrics,Identity (no normalization needed)
+R,R,Identity (no normalization needed)
+RDA,RDA,Identity (no normalization needed)
+SAS,SAS,Identity (no normalization needed)
+SPSS,SPSS,Identity (no normalization needed)
+SQL,SQL,Identity (no normalization needed)
+Salesforce,Salesforce,Identity (no normalization needed)
+Samvera,Samvera,Identity (no normalization needed)
+ServiceNow AI,ServiceNow,Platform; drop marketing suffix
+SharePoint,Microsoft SharePoint,Same product
+Sierra,Sierra,Identity (no normalization needed)
+Sierra ILS,Sierra,Same ILS
+Slack,Slack,Identity (no normalization needed)
+Springshare/LibGuides,LibGuides,Vendor/product pair; unify to product
+Stata,Stata,Identity (no normalization needed)
+Tableau,Tableau,Identity (no normalization needed)
+TensorFlow,TensorFlow,Identity (no normalization needed)
+WordPress,WordPress,Identity (no normalization needed)
+XML,XML,Identity (no normalization needed)
+Zoom,Zoom,Identity (no normalization needed)
+Zotero,Zotero,Identity (no normalization needed)
