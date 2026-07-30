@@ -1,0 +1,47 @@
+# Dependencies for rebuild_dataset.ipynb and rebuild/build_dataset.py
+#
+# The pipeline uses only pandas, numpy, and matplotlib; everything else it imports
+# (pathlib, argparse, subprocess, tempfile) is in the standard library.
+#
+# Install into a fresh environment:
+#     python3 -m venv .venv
+#     .venv/bin/pip install -r requirements.txt
+#     .venv/bin/python -m ipykernel install --user --name job-skills \
+#         --display-name "Python 3 (job_skills_analysis)"
+#
+# Then pick "Python 3 (job_skills_analysis)" in Jupyter's kernel menu.
+#
+# The --name must be exactly `job-skills`: rebuild_dataset.ipynb records that kernel
+# name, so a different one leaves the notebook prompting for a missing kernel. The
+# venv itself can live anywhere; put it outside the repo if you are not ignoring it.
+#
+# build_dataset.py needs no kernel — run it directly:
+#     .venv/bin/python build_dataset.py . --out rebuild
+
+pandas>=2.2,<4
+numpy>=1.26,<3
+matplotlib>=3.9,<4
+
+# Needed only to run the notebook; the script runs without it.
+ipykernel>=6.29
+
+# ---------------------------------------------------------------------------
+# Verified combinations
+#
+# The ranges above are not a guess. The pipeline was run end to end under both
+# of the following and produced byte-identical crosswalk.csv, membership_matrix.csv,
+# coverage.csv and jaccard_similarity.csv, plus a set-identical
+# tech_skills_normalized.csv:
+#
+#   Python 3.13.7 — pandas 2.2.3,  numpy 2.2.6,  matplotlib 3.9.2
+#   Python 3.13.7 — pandas 3.0.3,  numpy 2.5.1,  matplotlib 3.11.0
+#
+# Two version-sensitive spots, both already written to work either way:
+#   - DataFrame.stack() keeps NaN in pandas 3.x and drops it in 2.x, so the
+#     Jaccard pair ranking calls .dropna() explicitly.
+#   - Percentages use numpy's round-half-to-even, which is what produced the
+#     0.62 / 0.38 / 0.12 values in the published coverage.csv.
+#
+# To pin exactly instead, replace the three ranges above with one of the
+# verified triples.
+# ---------------------------------------------------------------------------
